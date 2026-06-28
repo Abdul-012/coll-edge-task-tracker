@@ -1,0 +1,23 @@
+{
+  "name": "coll-edge-task-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MERN Task Tracker assignment with React, Express, and MongoDB.",
+  "author": "Abdul Rahman",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace server",
+    "server": "npm run dev --workspace server",
+    "client": "npm run dev --workspace client",
+    "build": "npm run build --workspace client",
+    "start": "npm run start --workspace server",
+    "install:all": "npm install",
+    "lint": "npm run lint --workspace client"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
